@@ -95,6 +95,7 @@ description: Sports analytics portfolio — two reproducible Python projects on 
       <article class="project">
         <div class="project-head">
           <h3>Formula 1 2024 — Driver performance</h3>
+          <span class="badge">Completed</span>
         </div>
         <p class="project-sub">Python · pandas · matplotlib · Jolpica F1 API · 24 rounds, 479 race results, 120 sprint results</p>
 
@@ -134,6 +135,12 @@ description: Sports analytics portfolio — two reproducible Python projects on 
           </figcaption>
         </figure>
 
+        <div class="limitation">
+          <strong>Limitation.</strong> Points and finishing positions mix driver skill with car
+          performance, strategy, penalties and reliability, so this is a description of
+          outcomes rather than a ranking of drivers. Average finish also excludes retirements,
+          which flatters drivers in unreliable cars.
+        </div>
 
         <div class="project-links">
           <a href="https://github.com/JIANGRUOXUN/data-science-project/tree/main/f1_2024_driver_performance" target="_blank" rel="noopener">Project folder &amp; README →</a>
@@ -146,6 +153,7 @@ description: Sports analytics portfolio — two reproducible Python projects on 
       <article class="project">
         <div class="project-head">
           <h3>San Jose Sharks 2024-25 — Season analysis</h3>
+          <span class="badge">Completed</span>
         </div>
         <p class="project-sub">Python · pandas · matplotlib · NHL public API · 82 regular-season games</p>
 
@@ -184,6 +192,12 @@ description: Sports analytics portfolio — two reproducible Python projects on 
           </figcaption>
         </figure>
 
+        <div class="limitation">
+          <strong>Limitation.</strong> This is a descriptive analysis of one team with no
+          opponent-strength, injury or goaltender adjustment, and goal counts ignore shot
+          quality. Expected-goals data would be needed before claiming the team was
+          genuinely poor rather than unlucky.
+        </div>
 
         <div class="project-links">
           <a href="https://github.com/JIANGRUOXUN/data-science-project/tree/main/san_jose_sharks_2024_25" target="_blank" rel="noopener">Project folder &amp; README →</a>
@@ -222,12 +236,45 @@ description: Sports analytics portfolio — two reproducible Python projects on 
           car quality, and I now write limitations before conclusions. Next I will add a small
           test file that checks my aggregation logic against hand-verified rows, and extend the
           Formula 1 analysis to team-mate comparisons, which removes most of the car effect. That
-          is the step from describing a season to measuring performance.
+          is the step from describing a season to measuring performance, and both projects are
+          documented so that a reader can re-run them without asking me anything.
         </p>
         <p class="words">About 200 words.</p>
       </div>
     </section>
 
+    <section id="feedback">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Feedback and the change it caused</h2>
+      </div>
+      <div class="feedback-grid">
+        <div class="feedback-card">
+          <h4>What a classmate said</h4>
+          <blockquote>
+            “I can see the charts, but I cannot tell whether each project is finished or still
+            being built, and I had to open the repository to find out what the analysis cannot
+            tell me.”
+          </blockquote>
+          <p>
+            The review was about presentation, not code: the status of each project and its
+            limitation were buried in the README instead of being visible on the page.
+          </p>
+        </div>
+        <div class="feedback-card">
+          <h4>What I changed</h4>
+          <p>
+            I added a status badge to each project card, moved the limitation out of the README
+            into a highlighted note on the page, and made the verification result — the match
+            with the official standings — part of the project description.
+          </p>
+          <p>
+            Commit:
+            <a href="https://github.com/JIANGRUOXUN/data-science-portfolio/commits/main" target="_blank" rel="noopener"><span class="commit">Address peer feedback: show project status and limitations on the page</span></a>
+          </p>
+        </div>
+      </div>
+    </section>
 
     <section id="checklist">
       <div class="section-head">
